@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Finance",
+  "description": "Calculadora abrangente de valor futuro, presente, financiamento e avaliação de imóveis baseada em m² com painel bento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
